@@ -4,7 +4,7 @@ A small digital thank-you gift with a Christmas touch: an animated anime-style c
 
 ## Live page
 
-https://YOUR-USERNAME.github.io/heartfelt-gratitude/
+https://github.com/KS-Shalini/heartfelt-gratitude
 
 ## Features
 
